@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: story-gradient */
@@ -232,14 +242,17 @@ article h2:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;b
 <p><strong>確認日：2026年11月13日</strong>（Instagram ヘルプセンター、Instagram 公式ブログで確認。長さなどの決まりは変わることがあります）</p>
 <p><strong>この記事でわかること</strong></p>
 <ul><li>リールの長さの決まりと、はじめてに向いた長さ</li><li>ボタンを押す順番と、作りやすいネタ</li><li>おすすめに出やすくするコツと、お金がかかるかどうか</li></ul>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">リールの基本の決まり</a></li><li><a href="#s2">はじめてのリールのネタ</a></li><li><a href="#s3">リールの作り方の手順</a></li><li><a href="#s4">おすすめに出にくくなる動画</a></li><li><a href="#s5">公式が挙げる、大切な3つの数字</a></li><li><a href="#s6">トライアルリールで試してみる</a></li><li><a href="#s7">無料の編集アプリ「Edits」</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol></div><h2 id="s1">リールの基本の決まり</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/reel-tsukurikata--s1.jpg" alt="AIで作成したイメージ画像：リールの基本の決まり" width="960" height="536"></figure>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">リールの基本の決まり</a></li><li><a href="#s2">はじめてのリールのネタ</a></li><li><a href="#s3">リールの作り方の手順</a></li><li><a href="#s4">おすすめに出にくくなる動画</a></li><li><a href="#s5">公式が挙げる、大切な3つの数字</a></li><li><a href="#s6">トライアルリールで試してみる</a></li><li><a href="#s7">無料の編集アプリ「Edits」</a></li><li><a href="#s8">よくある質問</a></li><li><a href="#s9">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>アカウント</dt><dd>インスタを使うための、あなた専用の登録のこと</dd><dt>プロフィール</dt><dd>名前や自己紹介、投稿が並ぶ、アカウントの紹介の画面</dd><dt>フォロワー</dt><dd>あなたのアカウントをフォロー（登録）してくれた人</dd><dt>ハッシュタグ</dt><dd>投稿に付ける「#」から始まる言葉</dd><dt>キャプション</dt><dd>写真や動画の下に出る説明文</dd><dt>リール</dt><dd>縦長の短い動画の投稿</dd><dt>ストーリーズ</dt><dd>画面いっぱいに出て、24時間で消える投稿</dd><dt>Meta</dt><dd>Instagram と Facebook を運営している会社</dd><dt>Edits</dt><dd>Instagram が出している、動画を作るためのアプリ</dd></dl></div><h2 id="s1">リールの基本の決まり</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/reel-tsukurikata--s1.jpg" alt="AIで作成したイメージ画像：リールの基本の決まり" width="960" height="536"></figure>
 <p>リールは、インスタで見られる<strong>縦長の短い動画</strong>です。<br>フォローしていない人にも、おすすめとして表示されることがあります。<br>だから、新しいお客さんに知ってもらうのに向いています。</p>
 <p>まずは、公式ヘルプなどで確かめた決まりを表にまとめました。</p>
 <div class="tbl"><table><tr><th>項目</th><th>決まり</th></tr><tr><td>長さ</td><td>アプリのリールのカメラで、最大20分まで撮影・編集できる</td></tr><tr><td>新しい人へのおすすめ</td><td><strong>3分を超えるリールは、新しい人へのおすすめに表示されない</strong></td></tr><tr><td>縦横の比率</td><td>1.91:1〜9:16（縦長の9:16がスマホの画面いっぱい）</td></tr><tr><td>画質の目安</td><td>30FPS以上、720ピクセル以上</td></tr><tr><td>カバー画像</td><td>420×654ピクセル（1:1.55）</td></tr></table></div>
 <p>つまり、<strong>長さは3分以内、形は縦長</strong>、この2つを覚えておけば大丈夫です。</p>
 <figure class="fig"><img src="../img/fig/reel-tsukurikata-1.png" alt="説明用の図：3分を超えるリールは、新しい人へのおすすめに出ません。形は縦長で、9:16ならスマホの画面いっぱいです" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>3分を超えるリールは、新しい人へのおすすめに出ません。形は縦長で、9:16ならスマホの画面いっぱいです</figcaption></figure>
-<p>「FPS」は、1秒間に何枚の絵が動くかを表す数字です。<br>「ピクセル」は、画面の細かさを表す数字です。<br>むずかしく感じたら、気にしなくても平気です。<br>ふつうのスマホで縦に持って撮れば、たいていこの目安に届きます。</p>
+<p>「FPS」は、1秒間に何枚の絵が動くかを表す数字です。<br>「ピクセル」は、画面の細かさを表す数字です。<br>「カバー画像」は、リールがプロフィールに並ぶ時の表紙になる画像です。<br>むずかしく感じたら、気にしなくても平気です。<br>ふつうのスマホで縦に持って撮れば、たいていこの目安に届きます。</p>
 <p>はじめてなら、<strong>15〜30秒くらい</strong>が作りやすい長さです。<br>短いほど、最後まで見てもらいやすくなります。</p>
+<p>3つの長さを並べると、はじめての1本がどれくらい短くてよいかが分かります。</p>
+<figure class="kxc"><div class="kxc-h"><strong>リールの3つの長さ（秒にそろえて比べる）</strong><button type="button" class="kxc-re">もう一度</button></div><div class="kxc-col" role="img" aria-label="リールの3つの長さ（秒にそろえて比べる）"><div class="kxc-cg"><div class="kxc-cbs"><span class="kxc-cb s1 lo" style="--h:2.5%" title="はじめての目安：30秒"><b><span data-v="30">30</span></b></span></div><span class="kxc-cl">はじめての目安</span></div><div class="kxc-cg"><div class="kxc-cbs"><span class="kxc-cb s1" style="--h:15.0%" title="おすすめの上限：180秒"><b><span data-v="180">180</span></b></span></div><span class="kxc-cl">おすすめの上限</span></div><div class="kxc-cg"><div class="kxc-cbs"><span class="kxc-cb s1 hi" style="--h:100.0%" title="撮れる上限：1,200秒"><b><span data-v="1200">1,200</span></b></span></div><span class="kxc-cl">撮れる上限</span></div></div><p class="kxc-note">単位：秒</p><p class="kxc-note">はじめての目安は15〜30秒のうち長いほうの30秒。3分は180秒、20分は1200秒に直しています。確認日は2026年11月13日</p><details><summary>数字を表で見る</summary><div class="tbl"><table><tr><th>項目</th><th>数値</th></tr><tr><td>はじめての目安</td><td>30秒</td></tr><tr><td>おすすめの上限</td><td>180秒</td></tr><tr><td>撮れる上限</td><td>1,200秒</td></tr></table></div></details></figure>
+<p>つまり、<strong>はじめては30秒まで、新しい人に届けたいなら長くても3分まで</strong>と考えておけば迷いません。</p>
 <h2 id="s2">はじめてのリールのネタ</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/reel-tsukurikata--s2.jpg" alt="AIで作成したイメージ画像：はじめてのリールのネタ" width="960" height="536"></figure>
 <p>「何を撮ればいいか分からない」という時は、次の4つから選ぶと楽になります。<br>どれも、お店でふだんしていることを撮るだけです。</p>
 <ul><li><strong>できあがるまで</strong>：コーヒーをいれる、ケーキを仕上げる、ネイルを塗る</li><li><strong>お店の1日</strong>：開店の準備、お客さんが来る前の店内</li><li><strong>よくある質問に1つ答える</strong>：「予約なしでも入れますか？」など</li><li><strong>ビフォーアフター</strong>：整理収納、施術、リフォームなど</li></ul>
@@ -263,7 +276,7 @@ article h2:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;b
 <p>せっかく作ったリールが、新しい人に届かないのはもったいないですよね。<br>Instagram の公式ブログ「Instagram のランキングの仕組み」では、次のような動画はおすすめに出にくいと説明されています。</p>
 <div class="tbl"><table><tr><th>おすすめに出にくい動画</th><th>こうすると届きやすい</th></tr><tr><td>ほかのアプリのロゴ（透かし）が入っている</td><td>ほかのアプリで作った動画は、ロゴなしで書き出す</td></tr><tr><td>音が入っていない</td><td>声や音楽、お店の音などを入れる</td></tr><tr><td>ふちどりがある</td><td>画面いっぱいに映す</td></tr><tr><td>ほとんどが文字だけ</td><td>動きのある映像を中心にする</td></tr><tr><td>すでにインスタに投稿したもの</td><td>新しく撮った動画を使う</td></tr></table></div>
 <p>つまり、<strong>あなたが新しく撮った、音のある、画面いっぱいの動画</strong>がいちばん届きやすい、ということです。</p>
-<p>「透かし」は、動画のすみに小さく入る、ほかのアプリの名前やマークのことです。</p>
+<p>「透かし」は、動画のすみに小さく入る、ほかのアプリの名前やマークのことです。<br>「書き出す」は、編集した動画を、1本の動画として保存することです。</p>
 <p>さらに、Instagram の「おすすめのガイドライン」には、もう1つ書かれています。<br><strong>ほかの場所から持ってきて少し編集しただけの、オリジナルでない動画</strong>も、おすすめされません。<br>人の動画を使わず、あなたが撮った動画で作ると、安心して届けられます。</p>
 <p>お店の音は、思ったより使えます。<br>コーヒー豆をひく音、パンを切る音、はさみの音。<br>音楽を探さなくても、それだけで「音のある動画」になります。</p>
 <h2 id="s5">公式が挙げる、大切な3つの数字</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/reel-tsukurikata--s5.jpg" alt="AIで作成したイメージ画像：公式が挙げる、大切な3つの数字" width="960" height="536"></figure>
@@ -297,7 +310,13 @@ article h2:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;b
 <h2 id="s9">まとめ</h2>
 <p>リールの作り方を、もう一度まとめます。</p>
 <ul><li>リールは最大20分まで撮れるが、新しい人に届けるなら3分以内（はじめては15〜30秒）</li><li>ネタは「できあがるまで」「お店の1日」「よくある質問」「ビフォーアフター」</li><li>ほかのアプリのロゴ入り、音なし、文字だけ、人の動画はおすすめに出にくい</li><li>公式が挙げる大切な数字は、視聴時間・いいね・送信</li><li>トライアルリールなら、フォロワー以外にだけ先に試せる</li><li>編集は、無料のアプリ Edits でもできる（有料の Edits Plus がなくても作れる）</li></ul>
-<p>リールで新しい人に知ってもらえたら、次は<a href="story-tsukaikata.html">STEP 8 ストーリーズの使い方</a>です。フォロワーと仲良くなる方法をお伝えします。<br>あなたのお店なら、最初のリールでは何を撮ってみたいですか？</p><div class="next"><div class="next-h">今日できる次の一歩</div><p>最後まで読んでくださり、ありがとうございました。</p><p>まずは、この記事のステップを1つだけ、今日のうちにやってみませんか。5分でできることから始めると、次のステップが楽になります。</p><p>あなたのインスタで、いちばん届けたい相手はどんな人ですか？</p></div><p class="ainote">この記事は下書きにAIを使い、内容は運営者が公式情報で確認しています。画像はAIで作成したイメージです。</p><script>(function(O,N){
+<p>リールで新しい人に知ってもらえたら、次は<a href="story-tsukaikata.html">STEP 8 ストーリーズの使い方</a>です。フォロワーと仲良くなる方法をお伝えします。<br>あなたのお店なら、最初のリールでは何を撮ってみたいですか？</p><div class="next"><div class="next-h">今日できる次の一歩</div><p>最後まで読んでくださり、ありがとうございました。</p><p>まずは、この記事のステップを1つだけ、今日のうちにやってみませんか。5分でできることから始めると、次のステップが楽になります。</p><p>あなたのインスタで、いちばん届けたい相手はどんな人ですか？</p></div><p class="ainote">この記事は下書きにAIを使い、内容は運営者が公式情報で確認しています。画像はAIで作成したイメージです。</p><script>(function(){if(window.__kxc)return;window.__kxc=1;var R=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function num(el,go){var n=+el.dataset.v,d=(el.dataset.v.split(".")[1]||"").length,t0=null;if(R||!go){el.textContent=n.toLocaleString("ja-JP",{minimumFractionDigits:d,maximumFractionDigits:d});return}
+function st(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);el.textContent=(n*(1-Math.pow(1-p,3))).toLocaleString("ja-JP",{minimumFractionDigits:d,maximumFractionDigits:d});if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st);setTimeout(function(){el.textContent=n.toLocaleString("ja-JP",{minimumFractionDigits:d,maximumFractionDigits:d})},1600)}
+function play(c){c.classList.remove("in");void c.offsetWidth;c.classList.add("in");c.querySelectorAll("[data-v]").forEach(function(e){num(e,true)})}
+document.querySelectorAll(".kxc").forEach(function(c){var b=c.querySelector(".kxc-re");if(b)b.addEventListener("click",function(){play(c)});
+if(R||!("IntersectionObserver" in window)){c.classList.add("in");return}c.classList.add("ready");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(c);play(c)}})},{threshold:.35});io.observe(c)})})();</script><script>(function(O,N){
 var slug=location.pathname.split("/").pop().replace(".html",""),i=O.indexOf(slug);
 try{var rd=JSON.parse(localStorage.getItem("ig-read")||"[]");if(rd.indexOf(slug)<0){rd.push(slug);localStorage.setItem("ig-read",JSON.stringify(rd))}}catch(e){}
 var bar=document.createElement("div");bar.className="ig-bar";document.body.appendChild(bar);

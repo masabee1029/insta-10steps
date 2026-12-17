@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: story-gradient */
@@ -232,11 +242,11 @@ article h2:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;b
 <p><strong>確認日：2026年11月13日</strong>（Instagram ヘルプセンターで確認。数字の名前は変わることがあります）</p>
 <p><strong>この記事でわかること</strong></p>
 <ul><li>インサイトで、まず見ておきたい4つの数字の意味</li><li>見られる期間と、フォロワーの数で変わること</li><li>月に1回、10分ほどでできる振り返りの手順</li></ul>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">インサイトってなに？</a></li><li><a href="#s2">まず覚えたい4つの数字</a></li><li><a href="#s3">「フォロワー以外」の割合を見る</a></li><li><a href="#s4">見られる期間と、フォロワー数の条件</a></li><li><a href="#s5">月1回の振り返りの手順</a></li><li><a href="#s6">メモしておくと便利な数字</a></li><li><a href="#s7">よくある質問</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">インサイトってなに？</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/insight-mikata--s1.jpg" alt="AIで作成したイメージ画像：インサイトってなに？" width="960" height="536"></figure>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">インサイトってなに？</a></li><li><a href="#s2">まず覚えたい4つの数字</a></li><li><a href="#s3">「フォロワー以外」の割合を見る</a></li><li><a href="#s4">見られる期間と、フォロワー数の条件</a></li><li><a href="#s5">月1回の振り返りの手順</a></li><li><a href="#s6">メモしておくと便利な数字</a></li><li><a href="#s7">よくある質問</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>アカウント</dt><dd>インスタを使うための、あなた専用の登録のこと</dd><dt>プロフィール</dt><dd>名前や自己紹介、投稿が並ぶ、アカウントの紹介の画面</dd><dt>フォロワー</dt><dd>あなたのアカウントをフォロー（登録）してくれた人</dd><dt>プロアカウント</dt><dd>お店や仕事で使う人向けのアカウントの種類</dd><dt>インサイト</dt><dd>投稿やアカウントの数字を見られる画面</dd><dt>ハッシュタグ</dt><dd>投稿に付ける「#」から始まる言葉</dd><dt>リール</dt><dd>縦長の短い動画の投稿</dd></dl></div><h2 id="s1">インサイトってなに？</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/insight-mikata--s1.jpg" alt="AIで作成したイメージ画像：インサイトってなに？" width="960" height="536"></figure>
 <p>インサイトは、あなたのアカウントや投稿の数字を見られる画面です。<br>「何人に見てもらえたか」「何人が反応してくれたか」が分かります。</p>
 <p>公式ヘルプによると、<strong>公開アカウント</strong>なら無料で使えます。<br>個人アカウントでも、プロアカウント（お店や仕事向けのアカウント）でも使えます。<br>お金はかかりません。</p>
 <p>インサイトは、次の2か所から開けます。</p>
-<ol><li>プロフィール画面の「プロアカウントのダッシュボード」を押す</li><li>見たい投稿を開き、投稿の下にある「インサイトを見る」を押す</li></ol>
+<ol><li>プロフィール画面の「プロアカウントのダッシュボード」（数字やツールをまとめた画面）を押す</li><li>見たい投稿を開き、投稿の下にある「インサイトを見る」を押す</li></ol>
 <p>1つめを押すと、アカウント全体の数字が出ます。<br>2つめを押すと、その投稿だけの数字が出ます。</p>
 <p>アカウントを非公開（知り合いだけに見せる設定）にすると、インサイトは見られなくなります。<br>それでも、90日以内に公開に戻せば、それまでの数字がまた見られます。<br>うっかり非公開にしても、あわてなくて大丈夫です。</p>
 <h2 id="s2">まず覚えたい4つの数字</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/insight-mikata--s2.jpg" alt="AIで作成したイメージ画像：まず覚えたい4つの数字" width="960" height="536"></figure>
@@ -258,8 +268,8 @@ article h2:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;b
 <p><strong>90日より前の数字は、見られなくなります。</strong><br>月に1回、大事な数字をメモしておくと安心です。<br>あとで「半年前と比べてどうかな」と確かめられます。</p>
 <p>フォロワーが100人になるまでは、出てこない数字もあります。<br>それは、あなたのやり方が悪いせいではありません。<br>最初は「閲覧者」と「インタラクション」だけ見ておけば十分です。</p>
 <h2 id="s5">月1回の振り返りの手順</h2><figure class="sec-img"><img loading="lazy" decoding="async" src="../img/sec/insight-mikata--s5.jpg" alt="AIで作成したイメージ画像：月1回の振り返りの手順" width="960" height="536"></figure>
-<p>インサイトは、毎日見なくて大丈夫です。<br>月に1回、次の手順で見てみると、次に何を投稿するかが決めやすくなります。</p>
-<ol><li>期間を「30日」にする</li><li>アカウント全体の「閲覧者」と「新規フォロワー」を見る</li><li>投稿の中から、<strong>閲覧者がいちばん多かった投稿</strong>を1つ選ぶ</li><li>その投稿の「フォロワー以外」の割合を見る</li><li>良かった理由を、1つだけ考える（写真・ネタ・時間・ハッシュタグなど）</li><li>次の月は、その理由を取り入れた投稿を作る</li></ol>
+<p>インサイトは、毎日見なくて大丈夫です。<br>月に1回、次の手順で見てみると、次に何を投稿するかが決めやすくなります。<br>はじめに、プロフィール画面の「プロアカウントのダッシュボード」を押して、アカウント全体の数字を開いておきます。</p>
+<ol><li>見る期間を「30日」にする</li><li>アカウント全体の「閲覧者」と「新規フォロワー」を見る</li><li>投稿の中から、<strong>閲覧者がいちばん多かった投稿</strong>を1つ選ぶ</li><li>その投稿を開いて「インサイトを見る」を押し、「フォロワー以外」の割合を見る</li><li>良かった理由を、1つだけ考える（写真・ネタ・時間・ハッシュタグなど）</li><li>次の月は、その理由を取り入れた投稿を作る</li></ol>
 <figure class="zk" aria-label="図解：月1回の振り返り">
 <figcaption class="zk-h"><b>図解：月1回の振り返り（6つの手順）</b><small>6まで行ったら、次の月にまた1から</small></figcaption>
 <ol class="zk-cycle"><li><span class="zk-n">1</span>期間を<b>「30日」</b>にする</li><li><span class="zk-n">2</span><b>「閲覧者」</b>と<b>「新規フォロワー」</b>を見る</li><li><span class="zk-n">3</span>閲覧者がいちばん多かった投稿を1つ選ぶ</li><li><span class="zk-n">4</span>その投稿の<b>「フォロワー以外」</b>の割合を見る</li><li><span class="zk-n">5</span>良かった理由を、1つだけ考える</li><li><span class="zk-n">6</span>次の月は、その理由を取り入れて投稿</li></ol>
